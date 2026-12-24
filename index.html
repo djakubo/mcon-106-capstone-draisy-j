@@ -1,33 +1,40 @@
-<!doctype html>
-<html class="no-js" lang="">
-
+<!DOCTYPE html>
+<html lang="en">
 <head>
-  <meta charset="utf-8">
+  <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title></title>
-  <link rel="stylesheet" href="css/style.css">
-  <meta name="description" content="">
-
-  <meta property="og:title" content="">
-  <meta property="og:type" content="">
-  <meta property="og:url" content="">
-  <meta property="og:image" content="">
-  <meta property="og:image:alt" content="">
-
-  <link rel="icon" href="/favicon.ico" sizes="any">
-  <link rel="icon" href="/icon.svg" type="image/svg+xml">
-  <link rel="apple-touch-icon" href="icon.png">
-
-  <link rel="manifest" href="site.webmanifest">
-  <meta name="theme-color" content="#fafafa">
+  <title>Weather Board | Home</title>
 </head>
-
 <body>
+  <header>
+    <nav aria-label="Main navigation">
+      <ul>
+        <li><a href="index.html" aria-current="page">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="projects.html">Weather</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
 
-  <!-- Add your site or application content here -->
-  <p>Hello world! This is HTML5 Boilerplate.</p>
-  <script src="js/app.js"></script>
+  <main>
+    <h1>Weather Board</h1>
+    <p>A simple place to check weather conditions and forecast information.</p>
 
+    <section aria-labelledby="current-weather-heading">
+      <h2 id="current-weather-heading">Current weather</h2>
+      <p>Weather conditions will be shown here.</p>
+    </section>
+
+    <section aria-labelledby="forecast-preview-heading">
+      <h2 id="forecast-preview-heading">Forecast preview</h2>
+      <p>Forecast information will be added here.</p>
+      <p><a href="projects.html">View weather details</a></p>
+    </section>
+  </main>
+
+  <footer>
+    <p>Weather Board</p>
+  </footer>
 </body>
-
 </html>
